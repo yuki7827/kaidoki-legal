@@ -1,0 +1,10 @@
+title: 買いどき帳
+description: スーパーの値段を記録して、今が買いどきかを判定する iOS アプリ
+theme: jekyll-theme-minimal
+baseurl: "/kaidoki-legal"
+url: "https://yuki7827.github.io"
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
